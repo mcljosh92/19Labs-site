@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="19Labs - Digital transformation and tech solutions for small to medium businesses in Jersey, UK. Launching soon.">
+    <title>19Labs - Launching Soon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #F4E5C2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 600px;
+            width: 100%;
+        }
+        
+        svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+            <!-- Dot matrix background pattern -->
+            <defs>
+                <pattern id="dotMatrix" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <circle cx="10" cy="10" r="1.5" fill="#2C3E50" opacity="0.15"/>
+                </pattern>
+                <clipPath id="barClip">
+                    <rect x="110" y="249" width="180" height="7"/>
+                </clipPath>
+            </defs>
+            
+            <!-- Background with warm color -->
+            <rect width="400" height="300" fill="#F4E5C2"/>
+            <rect width="400" height="300" fill="url(#dotMatrix)"/>
+            
+            <!-- Window frame -->
+            <g id="windowFrame">
+                <!-- Combined title bar and content area as one unit -->
+                <rect x="100" y="60" width="200" height="180" fill="#3D5A6C" rx="4"/>
+                <rect x="100" y="95" width="200" height="145" fill="#FEFDFB"/>
+                
+                <!-- Window control buttons (Mac style) -->
+                <circle cx="115" cy="77.5" r="6" fill="#FF5F57"/>
+                <circle cx="135" cy="77.5" r="6" fill="#FFBD2E"/>
+                <circle cx="155" cy="77.5" r="6" fill="#28CA42"/>
+                
+                <!-- Company name - both 19 and Labs in same dark blue -->
+                <text x="200" y="185" font-family="'Courier New', monospace" font-size="95" fill="#3D5A6C" text-anchor="middle" font-weight="bold" letter-spacing="0">19</text>
+                <text x="200" y="220" font-family="'Courier New', monospace" font-size="42" fill="#3D5A6C" text-anchor="middle" font-weight="500" letter-spacing="2">Labs</text>
+                
+                <!-- Bottom status bar -->
+                <rect x="100" y="240" width="200" height="25" fill="#D5D5D5"/>
+                
+                <!-- Simple smooth progress bar with seamless wrap around -->
+                <rect x="110" y="249" width="180" height="7" fill="#E8E8E8" rx="3.5"/>
+                <g clip-path="url(#barClip)">
+                    <rect x="110" y="249" width="60" height="7" fill="#28CA42" rx="3.5">
+                        <animate attributeName="x" values="110;290" dur="2.5s" repeatCount="indefinite"/>
+                    </rect>
+                    <rect x="110" y="249" width="60" height="7" fill="#28CA42" rx="3.5">
+                        <animate attributeName="x" values="-70;110" dur="2.5s" repeatCount="indefinite"/>
+                    </rect>
+                </g>
+            </g>
+        </svg>
+    </div>
+</body>
+</html>
